@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="1304" viewBox="0 0 560 1304" role="img" aria-labelledby="architecture-title architecture-desc">
+  <title id="architecture-title">How the local Outlook MCP connection works</title>
+  <desc id="architecture-desc">An AI host exchanges tool calls and results with the local Outlook MCP server over stdio. The server reads an encrypted local token cache and uses Microsoft Graph over HTTPS to access the signed-in user's mailbox. Microsoft sign-in authorizes access and populates the cache. Access tokens are used by the server and Microsoft Graph, never returned to the AI host. The host can process returned email content using its own cloud service.</desc>
+  <defs>
+    <marker id="data-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1 L9 5 L1 9 Z" fill="#475B85"/></marker>
+    <marker id="auth-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1 L9 5 L1 9 Z" fill="#9C573D"/></marker>
+    <style>
+      text{font-family:Inter,Arial,sans-serif;fill:#202130}
+      .heading{font-size:32px;font-weight:700}
+      .section{font-size:28px;font-weight:700}
+      .label{font-size:28px;font-weight:700}
+      .body{font-size:24px}
+      .data{fill:none;stroke:#475B85;stroke-width:3;marker-start:url(#data-arrow);marker-end:url(#data-arrow)}
+      .auth{fill:none;stroke:#9C573D;stroke-width:3;stroke-dasharray:7 6;marker-end:url(#auth-arrow)}
+    </style>
+  </defs>
+  <rect width="560" height="1304" rx="20" fill="#FFFFFF"/>
+  <text x="28" y="48" class="heading">How the connection works</text>
+  <text x="28" y="84" class="body">Tool calls and Microsoft access</text>
+
+  <rect x="24" y="112" width="512" height="576" rx="24" fill="#F8F7FC" stroke="#DDD8EB" stroke-width="2"/>
+  <text x="44" y="152" class="section">Your computer</text>
+  <rect x="44" y="176" width="472" height="108" rx="18" fill="#E8DDF7"/>
+  <text x="68" y="218" class="label">AI host</text>
+  <text x="68" y="254" class="body">Your request, summaries and replies</text>
+
+  <path d="M280 290 V366" class="data"/>
+  <rect x="108" y="308" width="344" height="38" rx="10" fill="#F8F7FC"/>
+  <text x="280" y="335" text-anchor="middle" class="body">stdio: tools and results</text>
+
+  <rect x="44" y="376" width="472" height="108" rx="18" fill="#DDEBF9"/>
+  <text x="68" y="418" class="label">Outlook MCP server</text>
+  <text x="68" y="454" class="body">Calls Microsoft Graph for your tools</text>
+
+  <rect x="310" y="536" width="206" height="128" rx="18" fill="#F9E3D6"/>
+  <text x="334" y="577" class="label">Encrypted</text>
+  <text x="334" y="611" class="body">token cache</text>
+  <text x="334" y="643" class="body">Local storage</text>
+  <path d="M413 529 V491" class="auth"/>
+
+  <rect x="24" y="728" width="512" height="448" rx="24" fill="#F5FAF8" stroke="#D4E7DF" stroke-width="2"/>
+  <path d="M166 492 V706 H12 V868 H36" class="data"/>
+  <rect x="44" y="554" width="244" height="76" rx="12" fill="#F8F7FC"/>
+  <text x="166" y="583" text-anchor="middle" class="body">Mail API</text>
+  <text x="166" y="615" text-anchor="middle" class="body">over HTTPS</text>
+  <text x="44" y="770" class="section">Microsoft services</text>
+  <rect x="44" y="804" width="244" height="128" rx="18" fill="#D8EAF9"/>
+  <text x="68" y="846" class="label">Microsoft</text>
+  <text x="68" y="880" class="label">Graph API</text>
+  <text x="68" y="913" class="body">Mailbox access</text>
+
+  <rect x="316" y="804" width="200" height="128" rx="18" fill="#F9E3D6"/>
+  <text x="340" y="846" class="label">Microsoft</text>
+  <text x="340" y="880" class="label">sign-in</text>
+  <text x="340" y="913" class="body">Your consent</text>
+  <path d="M416 796 V672" class="auth"/>
+  <rect x="344" y="693" width="144" height="34" rx="8" fill="#FFFFFF"/>
+  <text x="416" y="719" text-anchor="middle" class="body">Authorize</text>
+
+  <path d="M166 940 V1032" class="data"/>
+  <rect x="76" y="965" width="180" height="36" rx="10" fill="#F5FAF8"/>
+  <text x="166" y="991" text-anchor="middle" class="body">Read / draft</text>
+  <rect x="44" y="1042" width="472" height="110" rx="18" fill="#D9EFE4"/>
+  <text x="68" y="1085" class="label">Your Microsoft mailbox</text>
+  <text x="68" y="1120" class="body">Messages and saved drafts</text>
+
+  <path d="M32 1214 H64" fill="none" stroke="#9C573D" stroke-width="3" stroke-dasharray="7 6"/>
+  <text x="78" y="1222" class="body">Sign-in and token access</text>
+  <text x="28" y="1261" class="body">Tokens go to Graph through the server.</text>
+  <text x="28" y="1291" class="body">The AI host receives tool results.</text>
+</svg>

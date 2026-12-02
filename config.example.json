@@ -1,0 +1,5 @@
+{
+  "client_id": "REPLACE_WITH_MICROSOFT_APPLICATION_CLIENT_ID",
+  "tenant_id": "common",
+  "enable_drafts": false
+}

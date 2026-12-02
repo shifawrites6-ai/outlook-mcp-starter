@@ -1,0 +1,138 @@
+{
+  "title": "Build an Outlook MCP Server: A Practical Beginner’s Guide",
+  "seoTitle": "Build an Outlook MCP Server: Beginner’s Guide",
+  "description": "Learn how an Outlook MCP server connects AI to Microsoft Graph. Set up a local Python starter, read email, save drafts, and understand public sharing.",
+  "slug": "build-outlook-mcp-server",
+  "author": "Shefa Ahsan",
+  "lastReviewed": "2026-12-02",
+  "canonicalUrl": "https://shefaahsan.com/blog/build-outlook-mcp-server/",
+  "githubUrl": "https://github.com/shifawrites6-ai/outlook-mcp-starter",
+  "projectStatus": "Local single-user developer preview; 28 offline tests passed; live Microsoft account validation pending.",
+  "sections": [
+    {
+      "id": "overview",
+      "title": "What does an Outlook MCP server actually do?",
+      "illustrationId": "outlook-mcp-architecture"
+    },
+    {
+      "id": "tools",
+      "title": "The five tools in this starter"
+    },
+    {
+      "id": "workflow",
+      "title": "A realistic workflow: email, summary, draft",
+      "illustrationId": "outlook-mcp-summary-draft"
+    },
+    {
+      "id": "setup",
+      "title": "Set it up on Windows or macOS"
+    },
+    {
+      "id": "code",
+      "title": "How a tool becomes a Graph request"
+    },
+    {
+      "id": "drafts",
+      "title": "Turn on drafts when you need them"
+    },
+    {
+      "id": "chatgpt",
+      "title": "Can you connect it to ChatGPT?"
+    },
+    {
+      "id": "limits",
+      "title": "What the results can and cannot tell you"
+    },
+    {
+      "id": "sharing",
+      "title": "Can you publicly share the project?",
+      "illustrationId": "outlook-mcp-public-sharing"
+    },
+    {
+      "id": "testing",
+      "title": "What has actually been tested?"
+    },
+    {
+      "id": "faq",
+      "title": "Frequently asked questions"
+    }
+  ],
+  "sources": [
+    {
+      "title": "What is the Model Context Protocol?",
+      "publisher": "Model Context Protocol",
+      "url": "https://modelcontextprotocol.io/docs/getting-started/intro"
+    },
+    {
+      "title": "Outlook mail API overview",
+      "publisher": "Microsoft",
+      "url": "https://learn.microsoft.com/en-us/graph/outlook-mail-concept-overview"
+    },
+    {
+      "title": "Single and multitenant apps",
+      "publisher": "Microsoft",
+      "url": "https://learn.microsoft.com/en-us/entra/identity-platform/single-and-multi-tenant-apps"
+    },
+    {
+      "title": "Interactive token acquisition with MSAL Python",
+      "publisher": "Microsoft",
+      "url": "https://learn.microsoft.com/en-us/entra/msal/python/getting-started/acquiring-tokens#interactive-acquire-token"
+    },
+    {
+      "title": "Microsoft Authentication Extensions for Python",
+      "publisher": "Microsoft",
+      "url": "https://github.com/AzureAD/microsoft-authentication-extensions-for-python"
+    },
+    {
+      "title": "Microsoft Graph permissions reference",
+      "publisher": "Microsoft",
+      "url": "https://learn.microsoft.com/en-us/graph/permissions-reference#mailreadwrite"
+    },
+    {
+      "title": "Create a reply draft",
+      "publisher": "Microsoft",
+      "url": "https://learn.microsoft.com/en-us/graph/api/message-createreply?view=graph-rest-1.0"
+    },
+    {
+      "title": "Secure MCP Tunnel",
+      "publisher": "OpenAI",
+      "url": "https://developers.openai.com/api/docs/guides/secure-mcp-tunnels"
+    },
+    {
+      "title": "Connecting custom MCP servers in ChatGPT",
+      "publisher": "OpenAI",
+      "url": "https://help.openai.com/en/articles/12584461-connecting-custom-mcp-servers-in-chatgpt"
+    },
+    {
+      "title": "Upload and submit your plugin",
+      "publisher": "OpenAI",
+      "url": "https://developers.openai.com/plugins/deploy/submission"
+    },
+    {
+      "title": "Submit desktop-only plugins",
+      "publisher": "OpenAI",
+      "url": "https://developers.openai.com/plugins/deploy/desktop-only"
+    }
+  ],
+  "illustrations": [
+    {
+      "id": "outlook-mcp-architecture",
+      "title": "Where the work happens",
+      "alt": "Architecture showing the AI host, local Outlook MCP server, encrypted token cache, Microsoft sign-in, Microsoft Graph, and the signed-in user’s mailbox.",
+      "src": "images/architecture.svg"
+    },
+    {
+      "id": "outlook-mcp-summary-draft",
+      "title": "From an email to a reviewed draft",
+      "alt": "Workflow showing message reading, summary, context checks, reply preview, and optional draft saving followed by review.",
+      "src": "images/draft-boundary.svg"
+    },
+    {
+      "id": "outlook-mcp-public-sharing",
+      "title": "Choose what you are sharing",
+      "alt": "Publication paths for sharing source code, operating a hosted MCP service, and seeking an OpenAI directory listing.",
+      "src": "images/publishing-paths.svg"
+    }
+  ],
+  "downloadUrl": "https://shefaahsan.com/downloads/outlook-mcp-starter.zip"
+}

@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "outlook-mcp-starter"
+version = "0.1.0"
+description = "A single-user Outlook MCP server with delegated Microsoft sign-in"
+requires-python = ">=3.11"
+dependencies = [
+  "mcp==1.29.0",
+  "httpx==0.28.1",
+  "msal==1.39.0",
+  "msal-extensions==1.3.1",
+]
+
+[project.scripts]
+outlook-mcp = "outlook_mcp.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["outlook_mcp*"]

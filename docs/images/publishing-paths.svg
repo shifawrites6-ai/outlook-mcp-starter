@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="1440" viewBox="0 0 560 1440" role="img" aria-labelledby="publishing-title publishing-desc">
+  <title id="publishing-title">Three distinct ways to share and use the Outlook MCP project</title>
+  <desc id="publishing-desc">Choose a goal. Sharing the source means publishing code and setup instructions on GitHub, with each user running and authorizing their own copy. Private use means one mailbox owner using a local MCP host or an eligible ChatGPT secure tunnel. Offering a shared hosted service requires per-user Microsoft sign-in, isolated token storage and HTTPS hosting. For public directory discovery, identity and domain verification, submission and OpenAI review come before a separate publication action.</desc>
+  <defs>
+    <marker id="path-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1 L9 5 L1 9 Z" fill="#59647A"/></marker>
+    <style>
+      text{font-family:Inter,Arial,sans-serif;fill:#202130}
+      .heading{font-size:32px;font-weight:700}
+      .label{font-size:28px;font-weight:700}
+      .body{font-size:24px}
+      .line{fill:none;stroke:#59647A;stroke-width:3;marker-end:url(#path-arrow)}
+    </style>
+  </defs>
+  <rect width="560" height="1440" rx="20" fill="#FFFFFF"/>
+  <text x="28" y="48" class="heading">Choose how to share it</text>
+  <text x="28" y="84" class="body">Source code, private use or a service</text>
+
+  <rect x="84" y="116" width="444" height="100" rx="18" fill="#E9E0F8"/>
+  <text x="108" y="159" class="label">What is your next step?</text>
+  <text x="108" y="193" class="body">These are separate paths.</text>
+
+  <path d="M306 224 V246 H40 V1140" fill="none" stroke="#59647A" stroke-width="3"/>
+  <path d="M40 398 H76" class="line"/>
+  <path d="M40 708 H76" class="line"/>
+  <path d="M40 1140 H76" class="line"/>
+
+  <rect x="84" y="282" width="444" height="248" rx="20" fill="#E9E0F8"/>
+  <text x="108" y="328" class="label">1. Share the source</text>
+  <text x="108" y="370" class="body">Public GitHub repository</text>
+  <text x="108" y="404" class="body">Code + setup instructions</text>
+  <path d="M108 428 H504" stroke="#CFC0E5" stroke-width="2"/>
+  <text x="108" y="468" class="body">Each user runs a copy and</text>
+  <text x="108" y="501" class="body">signs in to their own account.</text>
+
+  <rect x="84" y="582" width="444" height="264" rx="20" fill="#DDEBF9"/>
+  <text x="108" y="628" class="label">2. Use it privately</text>
+  <text x="108" y="670" class="body">Local MCP host, or an eligible</text>
+  <text x="108" y="704" class="body">ChatGPT secure tunnel</text>
+  <path d="M108 728 H504" stroke="#BAD2E8" stroke-width="2"/>
+  <text x="108" y="769" class="body">One mailbox owner.</text>
+  <text x="108" y="803" class="body">Keep the connection private.</text>
+
+  <rect x="84" y="898" width="444" height="490" rx="20" fill="#D9EFE4"/>
+  <text x="108" y="944" class="label">3. Offer a shared service</text>
+  <text x="108" y="986" class="body">Per-user Microsoft sign-in</text>
+  <text x="108" y="1020" class="body">Isolated token storage</text>
+  <text x="108" y="1054" class="body">Hosted HTTPS MCP</text>
+  <path d="M108 1080 H504" stroke="#AFD5C2" stroke-width="2"/>
+  <text x="108" y="1121" class="body">For public directory discovery:</text>
+
+  <rect x="108" y="1152" width="396" height="82" rx="14" fill="#F9E3D6"/>
+  <text x="306" y="1186" text-anchor="middle" class="body">Verification + submission</text>
+  <text x="306" y="1217" text-anchor="middle" class="body">OpenAI review</text>
+  <path d="M306 1242 V1266" class="line"/>
+  <rect x="108" y="1276" width="396" height="82" rx="14" fill="#FFFFFF"/>
+  <text x="306" y="1310" text-anchor="middle" class="body">After approval:</text>
+  <text x="306" y="1341" text-anchor="middle" class="body">choose when to publish.</text>
+
+  <text x="28" y="1426" class="body">A public repository shares the source.</text>
+</svg>
